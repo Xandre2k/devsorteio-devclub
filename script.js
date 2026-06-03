@@ -2,13 +2,16 @@ const botao = document.querySelector(".button-sorteio");
 const output = document.querySelector(".output");
 function genNumber(){
 
-const min = Math.ceil(document.querySelector(".inputOne").value);
-const max = Math.floor(document.querySelector(".inputTwo").value);
-    if (!min && min !== 0 || !max && max !== 0) {
+    const minInput = document.querySelector(".inputOne").value;
+    const maxInput = document.querySelector(".inputTwo").value;
+   if (minInput === "" || maxInput === "") {
         output.textContent = "Preencha os dois campos!";
         output.style.display = "block";
         return;
     }
+    const min = Math.ceil(document.querySelector(".inputOne").value);
+    const max = Math.floor(document.querySelector(".inputTwo").value);
+ 
 
  if (min > max) {
         output.textContent = "O valor inicial deve ser menor que o final!";
