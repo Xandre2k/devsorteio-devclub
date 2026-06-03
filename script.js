@@ -13,7 +13,7 @@ function genNumber(){
     const max = Math.floor(document.querySelector(".inputTwo").value);
  
 
- if (min > max) {
+ if (min >= max) {
         output.textContent = "O valor inicial deve ser menor que o final!";
         output.style.display = "block";
         return;
